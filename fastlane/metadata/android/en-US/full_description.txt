@@ -1,0 +1,16 @@
+Discover Hidalgo is an ad-free, offline pocket guide to the Mexican state of Hidalgo.
+
+It includes:
+
+* Typical food: 10 dishes and drinks with their history, approximate price and tips.
+* All 9 Magic Towns (Pueblos Magicos) of the state, with what to see, when to go and what it costs.
+* 8 natural and cultural attractions, such as springs, archaeological sites and landscapes.
+* Budget calculator: plan a route and estimate the cost per person.
+* Cultural trivia to test how much you know about Hidalgo.
+* Favourites: save places and dishes to check later.
+
+All content is bundled with the app and works without mobile data, which is handy while travelling. It asks for no permissions, collects no data and has no trackers.
+
+Prices and opening hours are indicative and may change, so confirm before travelling.
+
+Free software (GPL-3.0), made in Hidalgo, Mexico.

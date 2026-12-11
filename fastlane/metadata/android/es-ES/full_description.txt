@@ -1,0 +1,16 @@
+Descubre Hidalgo es una guía de bolsillo, sin anuncios y sin conexión a internet, para conocer el estado de Hidalgo.
+
+Incluye:
+
+* Gastronomía típica: 10 platillos y bebidas con su historia, precio aproximado y consejos para probarlos.
+* Los 9 Pueblos Mágicos del estado, con qué ver, cuándo ir y cuánto cuesta.
+* 8 atractivos naturales y culturales, como balnearios, zonas arqueológicas y paisajes.
+* Calculadora de presupuesto: arma tu ruta y estima el gasto por persona.
+* Trivia cultural para poner a prueba lo que sabes de Hidalgo.
+* Favoritos: guarda lugares y platillos para consultarlos después.
+
+Todo el contenido está incluido en la app y funciona sin datos móviles, ideal para viajar. No pide permisos, no recopila información y no tiene rastreadores.
+
+La información de precios y horarios es orientativa y puede cambiar; conviene confirmarla antes de viajar.
+
+Aplicación libre (GPL-3.0), hecha en Hidalgo, México.
