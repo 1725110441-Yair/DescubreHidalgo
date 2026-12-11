@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Descubre Hidalgo</string>
+    <string name="nav_home">Descubre Hidalgo</string>
+    <string name="nav_explorer">Explorar Hidalgo</string>
+    <string name="nav_calculator">Calculadora de Ruta</string>
+    <string name="nav_trivia">Trivia Cultural</string>
+    <string name="nav_favorites">Mis Favoritos</string>
+    <string name="nav_secret">Rincón Secreto</string>
+    <string name="action_back">Regresar</string>
+    <string name="action_share">Compartir recomendación</string>
+    <string name="share_subject">¡Descubre Hidalgo conmigo!</string>
+    <string name="share_chooser_title">Compartir guía de Hidalgo</string>
+</resources>

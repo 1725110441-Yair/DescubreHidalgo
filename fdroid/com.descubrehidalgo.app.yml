@@ -1,0 +1,26 @@
+Categories:
+  - Navigation
+  - Science & Education
+License: GPL-3.0-or-later
+AuthorName: Yair Olvera
+WebSite: https://github.com/Yair-Olvera/descubre-hidalgo
+SourceCode: https://github.com/Yair-Olvera/descubre-hidalgo
+IssueTracker: https://github.com/Yair-Olvera/descubre-hidalgo/issues
+
+AutoName: Descubre Hidalgo
+
+RepoType: git
+Repo: https://github.com/Yair-Olvera/descubre-hidalgo.git
+
+Builds:
+  - versionName: '1.0'
+    versionCode: 1
+    commit: v1.0
+    subdir: app
+    gradle:
+      - yes
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: '1.0'
+CurrentVersionCode: 1

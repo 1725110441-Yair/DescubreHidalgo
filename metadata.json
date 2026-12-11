@@ -1,0 +1,6 @@
+{
+  "name": "Descubre Hidalgo",
+  "description": "Guía interactiva de gastronomía típica, Pueblos Mágicos, atractivos naturales, trivia cultural y calculadora de presupuesto de Hidalgo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
