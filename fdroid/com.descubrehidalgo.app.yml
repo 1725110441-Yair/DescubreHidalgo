@@ -1,16 +1,16 @@
-Categories:
+﻿Categories:
   - Navigation
   - Science & Education
 License: GPL-3.0-or-later
 AuthorName: Yair Olvera
-WebSite: https://github.com/Yair-Olvera/descubre-hidalgo
-SourceCode: https://github.com/Yair-Olvera/descubre-hidalgo
-IssueTracker: https://github.com/Yair-Olvera/descubre-hidalgo/issues
+WebSite: https://github.com/1725110441-Yair/descubre-hidalgo
+SourceCode: https://github.com/1725110441-Yair/descubre-hidalgo
+IssueTracker: https://github.com/1725110441-Yair/descubre-hidalgo/issues
 
 AutoName: Descubre Hidalgo
 
 RepoType: git
-Repo: https://github.com/Yair-Olvera/descubre-hidalgo.git
+Repo: https://github.com/1725110441-Yair/descubre-hidalgo.git
 
 Builds:
   - versionName: '1.0'
