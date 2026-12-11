@@ -10,7 +10,7 @@ Todo lo que pide el formulario de AppGallery está aquí, listo para copiar y pe
 | Descripción completa | Menos de 8000 caracteres | `ficha-es.md` |
 | Categoría | Viajes (alternativa: Educación) | abajo |
 | Etiquetas | Turismo, Guía, Gastronomía | abajo |
-| Icono | `icon-512.png` (512x512) | esta carpeta |
+| Icono | `icon-512.png` (512x512) y `icon-216.png` (216x216) | esta carpeta |
 | Capturas | `screenshots/01-inicio.png` … `04-trivia.png` (1080x1920) | `screenshots/` |
 | Política de privacidad | https://1725110441-yair.github.io/DescubreHidalgo/privacy.html | `docs/privacy.html` |
 | Correo de contacto | yolvera176@gmail.com | — |
