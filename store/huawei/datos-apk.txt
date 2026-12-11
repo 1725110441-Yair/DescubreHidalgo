@@ -1,0 +1,21 @@
+APK para AppGallery
+===================
+
+Archivo          app-release.apk
+Tamaño           13 098 129 bytes (12.49 MB)
+Paquete          com.descubrehidalgo.app
+Versión          1.0 (versionCode 1)
+minSdk           24 (Android 7.0)
+targetSdk        36 (Android 16)
+Firma            v2 (APK Signature Scheme v2), no debug
+SHA-256 (APK)    d9c37cfd3c63e8d69e88077c5d314a01192d87f3429b60860cef0b8f63316402
+SHA-1   (APK)    c1aa4e1fb9eb57c4380587efab49e1f5cb622efd
+
+Huella del certificado de firma (SHA-256)
+  1f869b7b816b756a46db667ae8795d84fc1b03e7636bcec5cd5042f9df64f3cd
+
+Permisos solicitados
+  ninguno
+
+Descarga
+  https://github.com/1725110441-Yair/DescubreHidalgo/releases/download/v1.0/app-release.apk
